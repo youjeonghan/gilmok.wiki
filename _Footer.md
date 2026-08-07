@@ -1,0 +1,1 @@
+**길목** — 서비스 흐름을 분기 라인 위 Scene 프리뷰로 조망·편집 · [저장소](https://github.com/youjeonghan/gilmok) · [Releases](https://github.com/youjeonghan/gilmok/releases) · 문서 원본은 [docs/](https://github.com/youjeonghan/gilmok/tree/master/docs)
